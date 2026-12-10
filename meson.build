@@ -36,7 +36,7 @@ src  = [
   ]
 
 deps = [
-  dependency('fmt'),
+  dependency('fmt', version:'>=8.0.0'),
   dependency('gsl'),
   gomp_lib,
   ]
